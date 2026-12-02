@@ -8068,3 +8068,11 @@ cas.ai, 8f3c8c8c-826c-43cf-8b71-a64cefb44b16, DIRECT
 
 cas.ai, 9e8fd52c-1c89-4aa3-a89c-a815100479e1, DIRECT
 cas.ai, 34c976c3-b24d-4bb2-ad38-ab7f7c9484d5, DIRECT
+
+
+google.com, pub-9041187040625593, DIRECT, f08c47fec0942fa0
+essentiads.com, 32d9f147, RESELLER
+toponad.com,16aeaeeab92738,RESELLER,1d49fe424a1a456d
+adplify.ai,792996,RESELLER
+toponad.com,16aeaeeab92738,DIRECT,1d49fe424a1a456d
+media.net,8CU47UKG7,RESELLER
